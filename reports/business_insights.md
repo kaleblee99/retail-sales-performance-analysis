@@ -2,7 +2,7 @@
 
 ## Project: Superstore Retail Sales Analysis
 
-This report will summarize the key findings from the retail sales dataset.
+This report summarizes the key findings from the retail sales dataset.
 
 ## Key Performance Indicators
 
@@ -13,18 +13,27 @@ This report will summarize the key findings from the retail sales dataset.
 | Profit Margin | 12.46% |
 | Total Records | 9,994 |
 
+## Category Performance Analysis
+
+| Category | Total Sales | Total Profit | Profit Margin |
+|---|---:|---:|---:|
+| Furniture | $741,999.80 | $18,451.27 | 2.49% |
+| Office Supplies | $719,047.03 | $122,490.80 | 17.04% |
+| Technology | $836,154.03 | $145,454.95 | 17.40% |
+
 ## Initial Findings
 
-- Technology generated the highest total profit among the three categories.
-- Furniture generated substantially less profit than Technology and Office Supplies.
-- Tables, Bookcases, and Supplies were among the loss-making sub-categories.
+- Technology generated the highest sales and profit.
+- Office Supplies achieved a 17.04% profit margin.
+- Technology achieved a 17.40% profit margin.
+- Furniture achieved only a 2.49% profit margin despite generating substantial sales.
 
 ## Further Investigation
 
-- How do discounts affect profitability?
-- Which products generate the greatest losses?
-- Which regions perform best?
-- How do sales and profit change over time?
+- Why is Furniture's profit margin so low?
+- Which Furniture sub-categories generate losses?
+- Are high discounts contributing to lower Furniture profitability?
+- Which individual products are responsible for the largest losses?
 
 ## Final Recommendations
 
