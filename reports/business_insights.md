@@ -21,6 +21,26 @@ This report summarizes the key findings from the retail sales dataset.
 | Office Supplies | $719,047.03 | $122,490.80 | 17.04% |
 | Technology | $836,154.03 | $145,454.95 | 17.40% |
 
+## Furniture Sub-Category Analysis
+
+The Furniture category was broken down into four sub-categories to identify the sources of low profitability.
+
+| Sub-Category | Sales | Profit | Profit Margin |
+|---|---:|---:|---:|
+| Bookcases | $114,880.00 | -$3,472.56 | -3.02% |
+| Chairs | $328,449.10 | $26,590.17 | 8.09% |
+| Furnishings | $91,705.16 | $13,059.14 | 14.24% |
+| Tables | $206,965.53 | -$17,725.48 | -8.56% |
+
+### Key Findings
+
+- Tables generated the largest loss, approximately $17,725.
+- Bookcases also operated at a loss of approximately $3,473.
+- Chairs generated the highest total profit.
+- Furnishings achieved the strongest profit margin at 14.24%.
+
+**Business implication:** Tables and Bookcases require further investigation because both generate negative profits despite producing substantial sales.
+
 ## Initial Findings
 
 - Technology generated the highest sales and profit.
