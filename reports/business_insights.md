@@ -62,6 +62,38 @@ The five least profitable products in the Tables sub-category were identified us
 
 **Business implication:** Tables and Bookcases require further investigation because both generate negative profits despite producing substantial sales.
 
+## Discount and Profitability Analysis
+
+This analysis investigated the relationship between discount levels and profitability across the Superstore dataset.
+
+### Discount Performance
+
+| Discount | Total Sales | Total Profit | Profit Margin |
+|---|---:|---:|---:|
+| 0% | $1,087,908.47 | $320,987.63 | 29.51% |
+| 10% | $54,369.35 | $9,029.18 | 16.61% |
+| 15% | $27,558.52 | $1,418.99 | 5.15% |
+| 20% | $764,594.37 | $90,337.31 | 11.82% |
+| 30% | $103,226.66 | -$10,369.28 | -10.05% |
+| 32% | $14,493.46 | -$2,391.14 | -16.50% |
+| 40% | $116,417.78 | -$23,057.05 | -19.81% |
+| 45% | $5,484.97 | -$2,493.11 | -45.45% |
+| 50% | $58,918.54 | -$20,506.43 | -34.80% |
+| 60% | $6,644.70 | -$5,944.66 | -89.46% |
+| 70% | $40,620.28 | -$40,075.36 | -98.66% |
+| 80% | $16,963.76 | -$53,039.04 | -312.66% |
+
+### Key Findings
+
+- Discount levels of 30% or higher were associated with negative total profit.
+- The 0% discount group generated the highest total profit.
+- The 70% and 80% discount groups experienced particularly poor profitability.
+- The 20% discount group remained profitable, generating approximately $90,337.
+
+### Business Implication
+
+The results suggest that higher discounts may be reducing profitability. Businesses should investigate their discounting strategy, particularly for products receiving discounts of 30% or higher. Further analysis is needed to determine whether product category, pricing, or other factors contribute to these losses.
+
 ## Initial Findings
 
 - Technology generated the highest sales and profit.
